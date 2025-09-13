@@ -1,0 +1,36 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zey Omega Technologies</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 40px; background: #f0f2f5; text-align: center; }
+        h1 { color: #1e3c72; }
+        p { color: #333; font-size: 18px; }
+        .projects { margin-top: 40px; }
+        .project-card { display: inline-block; margin: 15px; padding: 20px; background: white; border-radius: 10px; width: 200px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .project-card a { color: #1e3c72; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>مرحبًا بكم في مؤسسة زاي أوميقا للتكنولوجيا</h1>
+    <p>نظام إدارة متكامل مبني على مبدأ التماسك البنائي</p>
+
+    <div class="projects">
+        <div class="project-card">
+            <h3>نواة النظام</h3>
+            <a href="https://github.com/zey-omega/erp-core">عرض الكود</a>
+        </div>
+        <div class="project-card">
+            <h3>Zey HRMS Pro</h3>
+            <a href="https://github.com/zey-omega/zey-hrms-pro">عرض الكود</a>
+        </div>
+        <div class="project-card">
+            <h3>Zey Health ERP</h3>
+            <a href="https://github.com/zey-omega/zey-health-erp">عرض الكود</a>
+        </div>
+    </div>
+</body>
+</html>
+```
